@@ -1,0 +1,1048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="SpiceVista Corporation — integrated red chilli processing infrastructure in Bareilly, Uttar Pradesh. PL Brand. Export-quality Teja (S17) and Bareilly 78 products." />
+  <title>SpiceVista Corporation | Integrated Red Chilli Processing</title>
+  <!-- Wix note: In Site Settings → SEO, paste the meta description above. Add Open Graph image after logo upload. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ============================================
+       SPICEVISTA — Design tokens (replicate in Wix Theme)
+       Primary: #8B0000  Accent: #D35400
+       ============================================ */
+    :root {
+      --color-primary: #8b0000;
+      --color-primary-dark: #5c0000;
+      --color-accent: #d35400;
+      --color-accent-light: #e67e22;
+      --color-text: #1a1a1a;
+      --color-muted: #5c5c5c;
+      --color-bg: #fafafa;
+      --color-white: #ffffff;
+      --color-border: #e8e8e8;
+      --font-heading: "Poppins", system-ui, sans-serif;
+      --font-body: "Poppins", system-ui, sans-serif;
+      --space-xs: 0.5rem;
+      --space-sm: 1rem;
+      --space-md: 1.5rem;
+      --space-lg: 2.5rem;
+      --space-xl: 4rem;
+      --space-2xl: 6rem;
+      --radius: 8px;
+      --shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+      --max-width: 1120px;
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--color-text);
+      background: var(--color-bg);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin-left: auto;
+      margin-right: auto;
+      padding-left: var(--space-md);
+      padding-right: var(--space-md);
+    }
+
+    /* ----- Header ----- */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      border-bottom: 1px solid var(--color-border);
+      backdrop-filter: blur(8px);
+    }
+
+    .header-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm) var(--space-md);
+      min-height: 72px;
+      padding-top: var(--space-sm);
+      padding-bottom: var(--space-sm);
+    }
+
+    .logo-link {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .logo-link:hover {
+      text-decoration: none;
+    }
+
+    .logo-img {
+      height: 48px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .logo-fallback {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: 1.125rem;
+      letter-spacing: 0.02em;
+      color: var(--color-primary);
+    }
+
+    .nav-main {
+      display: block;
+      width: 100%;
+      flex-basis: 100%;
+      order: 3;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    @media (min-width: 768px) {
+      .nav-main {
+        width: auto;
+        flex-basis: auto;
+        order: 0;
+      }
+    }
+
+    .nav-main ul {
+      list-style: none;
+      margin: 0;
+      padding: 0 0 var(--space-xs);
+      display: flex;
+      flex-wrap: nowrap;
+      gap: var(--space-md);
+      align-items: center;
+      justify-content: flex-start;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+
+    @media (min-width: 768px) {
+      .nav-main ul {
+        flex-wrap: wrap;
+        justify-content: flex-end;
+        overflow: visible;
+        padding-bottom: 0;
+      }
+    }
+
+    .nav-main a {
+      font-weight: 500;
+      font-size: 0.9rem;
+      color: var(--color-text);
+      text-decoration: none;
+    }
+
+    .nav-main a:hover {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    /* ----- Buttons ----- */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.75rem 1.5rem;
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.95rem;
+      border-radius: var(--radius);
+      border: 2px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.15s;
+    }
+
+    .btn:hover {
+      text-decoration: none;
+    }
+
+    .btn:focus-visible {
+      outline: 2px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    .btn--primary {
+      background: var(--color-accent);
+      color: var(--color-white);
+      border-color: var(--color-accent);
+    }
+
+    .btn--primary:hover {
+      background: var(--color-accent-light);
+      border-color: var(--color-accent-light);
+      color: var(--color-white);
+    }
+
+    .btn--outline {
+      background: transparent;
+      color: var(--color-white);
+      border-color: var(--color-white);
+    }
+
+    .hero .btn--outline:hover {
+      background: var(--color-white);
+      color: var(--color-primary);
+    }
+
+    .btn--secondary {
+      background: var(--color-primary);
+      color: var(--color-white);
+      border-color: var(--color-primary);
+    }
+
+    .btn--secondary:hover {
+      background: var(--color-primary-dark);
+      border-color: var(--color-primary-dark);
+      color: var(--color-white);
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    /* ----- Section typography ----- */
+    .section-label {
+      display: block;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--color-accent);
+      margin-bottom: var(--space-xs);
+    }
+
+    .section-title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--color-primary);
+      margin: 0 0 var(--space-md);
+    }
+
+    .section-lead {
+      font-size: 1.05rem;
+      color: var(--color-muted);
+      max-width: 42rem;
+      margin: 0 0 var(--space-lg);
+    }
+
+    .section {
+      padding-top: var(--space-xl);
+      padding-bottom: var(--space-xl);
+    }
+
+    .section--alt {
+      background: var(--color-white);
+    }
+
+    .section--dark {
+      background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+      color: var(--color-white);
+    }
+
+    .section--dark .section-title {
+      color: var(--color-white);
+    }
+
+    .section--dark .section-lead {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    /* ----- HERO ----- */
+    .hero {
+      position: relative;
+      min-height: min(88vh, 720px);
+      display: flex;
+      align-items: center;
+      padding-top: var(--space-lg);
+      padding-bottom: var(--space-xl);
+      overflow: hidden;
+    }
+
+    .hero__bg {
+      position: absolute;
+      inset: 0;
+      background-color: #2a0a0a;
+      background-image: linear-gradient(
+          105deg,
+          rgba(139, 0, 0, 0.92) 0%,
+          rgba(26, 10, 8, 0.75) 45%,
+          rgba(26, 10, 8, 0.55) 100%
+        ),
+        url("https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+    }
+
+    .hero__inner {
+      position: relative;
+      z-index: 1;
+      max-width: 40rem;
+    }
+
+    .hero__title {
+      font-family: var(--font-heading);
+      font-size: clamp(1.85rem, 5vw, 2.75rem);
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--color-white);
+      margin: 0 0 var(--space-md);
+    }
+
+    .hero__tagline {
+      font-size: clamp(0.95rem, 2vw, 1.125rem);
+      color: rgba(255, 255, 255, 0.92);
+      margin: 0 0 var(--space-lg);
+      max-width: 36rem;
+    }
+
+    .hero__ribbon {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-accent-light);
+      margin-bottom: var(--space-sm);
+      padding-bottom: 2px;
+      border-bottom: 2px solid var(--color-accent);
+    }
+
+    /* ----- Cards grid ----- */
+    .grid-4 {
+      display: grid;
+      gap: var(--space-md);
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 600px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .grid-4 {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .card {
+      background: var(--color-white);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+      padding: var(--space-md);
+      box-shadow: var(--shadow);
+      height: 100%;
+    }
+
+    .card__icon {
+      width: 48px;
+      height: 48px;
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(139, 0, 0, 0.12), rgba(211, 84, 0, 0.15));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      margin-bottom: var(--space-sm);
+    }
+
+    .card__title {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin: 0 0 var(--space-xs);
+    }
+
+    .card__text {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--color-muted);
+    }
+
+    /* ----- Flagship ----- */
+    .flagship {
+      border: 2px solid var(--color-primary);
+      border-radius: 12px;
+      padding: var(--space-lg);
+      background: linear-gradient(180deg, #fff 0%, #fff8f5 100%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .flagship::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 40%;
+      max-width: 280px;
+      height: 100%;
+      background: radial-gradient(ellipse at top right, rgba(211, 84, 0, 0.15), transparent 70%);
+      pointer-events: none;
+    }
+
+    .flagship__grid {
+      display: grid;
+      gap: var(--space-lg);
+      align-items: center;
+    }
+
+    @media (min-width: 900px) {
+      .flagship__grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .flagship__badge {
+      display: inline-block;
+      background: var(--color-primary);
+      color: var(--color-white);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      padding: 0.35rem 0.75rem;
+      border-radius: 4px;
+      margin-bottom: var(--space-sm);
+    }
+
+    .flagship__name {
+      font-family: var(--font-heading);
+      font-size: clamp(1.75rem, 3vw, 2.25rem);
+      font-weight: 700;
+      color: var(--color-primary);
+      margin: 0 0 var(--space-sm);
+    }
+
+    .flagship__variants {
+      list-style: none;
+      margin: var(--space-md) 0 0;
+      padding: 0;
+    }
+
+    .flagship__variants li {
+      position: relative;
+      padding-left: 1.5rem;
+      margin-bottom: var(--space-xs);
+      font-weight: 500;
+    }
+
+    .flagship__variants li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.5em;
+      width: 8px;
+      height: 8px;
+      background: var(--color-accent);
+      border-radius: 50%;
+    }
+
+    .flagship__visual {
+      aspect-ratio: 4/3;
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, #8b0000 0%, #5c0000 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.9);
+      font-size: 0.9rem;
+      text-align: center;
+      padding: var(--space-md);
+      min-height: 200px;
+    }
+
+    /* ----- Product lists ----- */
+    .product-cols {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    @media (min-width: 768px) {
+      .product-cols {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .product-block h3 {
+      font-family: var(--font-heading);
+      font-size: 1.15rem;
+      color: var(--color-primary);
+      margin: 0 0 var(--space-sm);
+      padding-bottom: var(--space-xs);
+      border-bottom: 2px solid var(--color-accent);
+    }
+
+    .product-block ul {
+      margin: 0;
+      padding-left: 1.25rem;
+      color: var(--color-muted);
+    }
+
+    .product-block li {
+      margin-bottom: var(--space-xs);
+    }
+
+    /* ----- Process steps ----- */
+    .process {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    @media (min-width: 768px) {
+      .process {
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-sm);
+      }
+    }
+
+    .process__step {
+      text-align: center;
+      padding: var(--space-md);
+      background: var(--color-white);
+      border-radius: var(--radius);
+      border: 1px solid var(--color-border);
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .process__step:not(:last-child)::after {
+        content: "→";
+        position: absolute;
+        right: -0.65rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--color-accent);
+        font-weight: 700;
+        font-size: 1.25rem;
+      }
+    }
+
+    .process__num {
+      display: inline-flex;
+      width: 2.5rem;
+      height: 2.5rem;
+      align-items: center;
+      justify-content: center;
+      background: var(--color-primary);
+      color: var(--color-white);
+      font-weight: 700;
+      border-radius: 50%;
+      margin-bottom: var(--space-sm);
+      font-size: 0.9rem;
+    }
+
+    .process__label {
+      font-weight: 600;
+      color: var(--color-text);
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    /* ----- Gallery ----- */
+    .gallery {
+      display: grid;
+      gap: var(--space-sm);
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 600px) {
+      .gallery {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 900px) {
+      .gallery {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .gallery__item {
+      aspect-ratio: 4/3;
+      border-radius: var(--radius);
+      background: #ddd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-muted);
+      font-size: 0.85rem;
+      font-weight: 500;
+      text-align: center;
+      padding: var(--space-sm);
+      border: 1px dashed var(--color-border);
+    }
+
+    /* ----- Contact ----- */
+    .contact-grid {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    @media (min-width: 768px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+      }
+    }
+
+    .contact-details p {
+      margin: 0 0 var(--space-sm);
+      color: var(--color-muted);
+    }
+
+    .contact-details strong {
+      color: var(--color-text);
+      display: block;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.25rem;
+    }
+
+    .form-group {
+      margin-bottom: var(--space-md);
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 500;
+      margin-bottom: var(--space-xs);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem;
+      font-family: inherit;
+      font-size: 1rem;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius);
+    }
+
+    .form-group textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    /* ----- Footer ----- */
+    .site-footer {
+      background: #1a1a1a;
+      color: #ccc;
+      padding: var(--space-xl) 0 var(--space-lg);
+    }
+
+    .site-footer a {
+      color: #eee;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.2fr 1fr 1fr;
+      }
+    }
+
+    .footer-brand .logo-img {
+      height: 40px;
+      opacity: 0.95;
+    }
+
+    .footer-brand .logo-fallback {
+      color: #fff;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.5;
+      margin: var(--space-md) 0 0;
+      max-width: 28rem;
+    }
+
+    .footer-links h3,
+    .footer-contact h3 {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-accent-light);
+      margin: 0 0 var(--space-sm);
+    }
+
+    .footer-links ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: var(--space-xs);
+    }
+
+    .footer-links a {
+      font-size: 0.9rem;
+    }
+
+    .footer-bottom {
+      margin-top: var(--space-lg);
+      padding-top: var(--space-md);
+      border-top: 1px solid #333;
+      font-size: 0.8rem;
+      text-align: center;
+      color: #888;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      z-index: 999;
+      padding: 0.5rem 1rem;
+      background: var(--color-primary);
+      color: #fff;
+    }
+
+    .skip-link:focus {
+      left: var(--space-sm);
+      top: var(--space-sm);
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ========== HEADER ========== -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="logo-link" href="#hero" aria-label="SpiceVista Corporation home">
+        <!-- Wix: Replace src with Media Manager upload. Recommended height ~48px. -->
+        <img
+          class="logo-img"
+          src="assets/spicevista-logo.png"
+          alt="SpiceVista Corporation logo"
+          width="180"
+          height="48"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+        />
+        <span class="logo-fallback" style="display: none">SPICEVISTA</span>
+      </a>
+      <nav class="nav-main" aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#infrastructure">Infrastructure</a></li>
+          <li><a href="#flagship">Products</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#gallery">Facility</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ========== 1. HERO ========== -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" role="img" aria-label="Industrial processing facility atmosphere"></div>
+      <div class="container hero__inner">
+        <span class="hero__ribbon">PL Brand · Bareilly, Uttar Pradesh</span>
+        <h1 id="hero-title" class="hero__title">Integrated Red Chilli Processing Infrastructure</h1>
+        <p class="hero__tagline">
+          Everything required for red chilli processing is available under one integrated infrastructure — from storage to sorting to processing, all under one facility.
+        </p>
+        <div class="btn-group">
+          <a class="btn btn--primary" href="#product-range">Explore Products</a>
+          <a class="btn btn--outline" href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. ABOUT ========== -->
+    <section id="about" class="section section--alt" aria-labelledby="about-title">
+      <div class="container">
+        <span class="section-label">About Us</span>
+        <h2 id="about-title" class="section-title">Professionally managed processing. One integrated facility.</h2>
+        <p class="section-lead">
+          <strong>SpiceVista Corporation</strong> is a red chilli processing company based in <strong>Bareilly, Uttar Pradesh</strong>, operating under the <strong>PL Brand</strong>. Our strength lies in an end-to-end setup: cold storage, precision sorting, stem handling, and grinding — coordinated in one place so quality and traceability stay consistent from intake to final product.
+        </p>
+        <p class="section-lead" style="margin-top: calc(var(--space-md) * -0.5)">
+          That integrated model supports both domestic supply and <strong>export-focused</strong> programmes, with infrastructure designed for scale, hygiene, and repeatability.
+        </p>
+      </div>
+    </section>
+
+    <!-- ========== 3. INFRASTRUCTURE ========== -->
+    <section id="infrastructure" class="section" aria-labelledby="infra-title">
+      <div class="container">
+        <span class="section-label">Capabilities</span>
+        <h2 id="infra-title" class="section-title">Infrastructure built for integrated processing</h2>
+        <p class="section-lead">
+          Four pillars of our facility work together so sourcing, preparation, and finishing stay under one roof.
+        </p>
+        <div class="grid-4">
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">❄️</div>
+            <h3 class="card__title">Cold Storage</h3>
+            <p class="card__text">Controlled storage to preserve raw material integrity before processing.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">🔍</div>
+            <h3 class="card__title">Optical Sortex (AI-based)</h3>
+            <p class="card__text">Advanced optical sorting for consistency, defect removal, and grade control.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">✂️</div>
+            <h3 class="card__title">Stem Cutting System</h3>
+            <p class="card__text">Dedicated stem handling for stemless and stem-cut product streams.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon" aria-hidden="true">⚙️</div>
+            <h3 class="card__title">Grinding Plant</h3>
+            <p class="card__text">In-house grinding for powder and flakes with process control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. FLAGSHIP PRODUCT ========== -->
+    <section id="flagship" class="section section--alt" aria-labelledby="flagship-title">
+      <div class="container">
+        <span class="section-label">Flagship</span>
+        <h2 id="flagship-title" class="section-title">Teja (S17) Red Chilli</h2>
+        <p class="section-lead">
+          Our flagship line is positioned for buyers who need reliable heat, colour, and supply discipline — with <strong>export-oriented</strong> documentation and packing readiness.
+        </p>
+        <div class="flagship">
+          <div class="flagship__grid">
+            <div>
+              <span class="flagship__badge">Highlight</span>
+              <h3 class="flagship__name">Teja (S17) — premium segment</h3>
+              <p style="color: var(--color-muted); margin: 0 0 var(--space-md)">
+                S17 is specified and recognised in international trade; we align processing and grading to support consistent lots for discerning markets.
+              </p>
+              <p style="font-weight: 600; color: var(--color-primary); margin: 0 0 var(--space-xs)">Variants</p>
+              <ul class="flagship__variants">
+                <li>Stemless</li>
+                <li>Stem cut</li>
+              </ul>
+            </div>
+            <div class="flagship__visual" role="img" aria-label="Product imagery placeholder">
+              Teja (S17) product imagery<br />
+              <small style="opacity: 0.85">Replace with studio or bulk-line photo in Wix</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. PRODUCT RANGE ========== -->
+    <section id="product-range" class="section" aria-labelledby="range-title">
+      <div class="container">
+        <span class="section-label">Range</span>
+        <h2 id="range-title" class="section-title">Product range</h2>
+        <p class="section-lead">
+          Beyond flagship lines, we support structured programmes across whole chilli, powders, flakes, and value-added options under the PL Brand.
+        </p>
+        <div class="product-cols">
+          <div class="product-block card">
+            <h3>Bareilly 78 Red Chilli</h3>
+            <ul>
+              <li>Whole</li>
+              <li>Powder</li>
+              <li>Flakes</li>
+            </ul>
+          </div>
+          <div class="product-block card">
+            <h3>Value-added</h3>
+            <ul>
+              <li>PL Gold Chilli Powder</li>
+              <li>Custom Processing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. PROCESS FLOW ========== -->
+    <section id="process" class="section section--dark" aria-labelledby="process-title">
+      <div class="container">
+        <span class="section-label" style="color: var(--color-accent-light)">Approach</span>
+        <h2 id="process-title" class="section-title">From source to specification</h2>
+        <p class="section-lead">
+          A simple, auditable path: each stage connects to the next inside the same integrated facility — reducing handoffs and protecting product integrity.
+        </p>
+        <div class="process">
+          <div class="process__step">
+            <span class="process__num">1</span>
+            <p class="process__label">Sourcing</p>
+          </div>
+          <div class="process__step">
+            <span class="process__num">2</span>
+            <p class="process__label">Sorting</p>
+          </div>
+          <div class="process__step">
+            <span class="process__num">3</span>
+            <p class="process__label">Processing</p>
+          </div>
+          <div class="process__step">
+            <span class="process__num">4</span>
+            <p class="process__label">Final Product</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. GALLERY ========== -->
+    <section id="gallery" class="section section--alt" aria-labelledby="gallery-title">
+      <div class="container">
+        <span class="section-label">Facility</span>
+        <h2 id="gallery-title" class="section-title">Inside our infrastructure</h2>
+        <p class="section-lead">Placeholder grid — swap each tile for your photography in Wix Media.</p>
+        <div class="gallery">
+          <div class="gallery__item">Factory</div>
+          <div class="gallery__item">Machinery</div>
+          <div class="gallery__item">Cold storage</div>
+          <div class="gallery__item">Office</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. CONTACT ========== -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <span class="section-label">Contact</span>
+        <h2 id="contact-title" class="section-title">Talk to SpiceVista</h2>
+        <p class="section-lead">
+          For product specifications, sampling, or export discussions, reach out using the details below. Replace placeholders with your live contact information.
+        </p>
+        <div class="contact-grid">
+          <div class="contact-details card">
+            <p>
+              <strong>Phone</strong>
+              <a href="tel:+000000000000">+00 (000) 000-0000</a>
+            </p>
+            <p>
+              <strong>Email</strong>
+              <a href="mailto:info@spicevista.example">info@spicevista.example</a>
+            </p>
+            <p>
+              <strong>Location</strong>
+              Bareilly, Uttar Pradesh, India
+            </p>
+          </div>
+          <div class="card">
+            <!-- Wix: Use Wix Forms app instead of raw form for submissions -->
+            <form action="#" method="get" aria-label="Contact request">
+              <div class="form-group">
+                <label for="c-name">Name</label>
+                <input id="c-name" name="name" type="text" autocomplete="name" placeholder="Your name" />
+              </div>
+              <div class="form-group">
+                <label for="c-phone">Phone</label>
+                <input id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number" />
+              </div>
+              <div class="form-group">
+                <label for="c-msg">Message</label>
+                <textarea id="c-msg" name="message" placeholder="How can we help?"></textarea>
+              </div>
+              <button class="btn btn--secondary" type="submit">Send message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== 9. FOOTER ========== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="logo-link" href="#hero" aria-label="SpiceVista Corporation home">
+            <img
+              class="logo-img"
+              src="assets/spicevista-logo.png"
+              alt=""
+              width="160"
+              height="42"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+            />
+            <span class="logo-fallback" style="display: none">SPICEVISTA</span>
+          </a>
+          <p>
+            SpiceVista Corporation delivers integrated red chilli processing under one roof — storage, sorting, and finishing — built for trust and export readiness.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h3>Quick links</h3>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#infrastructure">Infrastructure</a></li>
+            <li><a href="#flagship">Teja (S17)</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h3>Location</h3>
+          <p style="margin: 0; font-size: 0.9rem">Bareilly, Uttar Pradesh</p>
+          <p style="margin: var(--space-sm) 0 0; font-size: 0.9rem">PL Brand</p>
+        </div>
+      </div>
+      <p class="footer-bottom">© <span id="y"></span> SpiceVista Corporation. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    /* Minimal: year + smooth scroll polyfill not needed — CSS scroll-behavior supported in Wix Velo optional */
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
